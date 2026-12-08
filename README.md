@@ -5,7 +5,7 @@ further development, bug fixes, or dependency updates. It is retained so that
 code which already installs it keeps working.
 
 The package has been superseded by
-**[gflab/clinstats](https://github.com/gflab/clinstats)**, which is actively
+**[fenggaolab/clinstats](https://github.com/fenggaolab/clinstats)**, which is actively
 maintained and carries the same statistical routines with input validation,
 tidy output, tests, documentation, and continuous integration.
 
@@ -22,7 +22,7 @@ recurrence score, and two R Markdown report templates.
 
 ```r
 install.packages("remotes")
-remotes::install_github("gflab/clinstats")
+remotes::install_github("fenggaolab/clinstats")
 ```
 
 | Task | gaofenglib (retired) | clinstats (maintained) |
